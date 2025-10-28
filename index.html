@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Web Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to My Simple Page</h1>
+            <p class="subtitle">A beautiful, interactive webpage</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Interactive Counter</h2>
+                <div class="counter-display">
+                    <span id="count">0</span>
+                </div>
+                <div class="button-group">
+                    <button id="decrease" class="btn btn-danger">Decrease</button>
+                    <button id="reset" class="btn btn-secondary">Reset</button>
+                    <button id="increase" class="btn btn-success">Increase</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Hello, World!</h2>
+                <button id="greet" class="btn btn-primary">Click Me</button>
+                <p id="greeting" class="greeting-text"></p>
+            </div>
+
+            <div class="card">
+                <h2>Color Picker</h2>
+                <input type="color" id="colorPicker" value="#6366f1">
+                <button id="changeColor" class="btn btn-info">Change Background</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Created with HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
